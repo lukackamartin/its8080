@@ -1,0 +1,6 @@
+*
+!.gitignore
+!dataset/
+!dataset/*.csv
+!ITS8080_project.ipynb
+!requirements.txt
